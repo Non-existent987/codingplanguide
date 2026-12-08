@@ -147,18 +147,18 @@ function firstPrice(note) {
     <div class="chart-home">
       {[
         { rank: 1, name: 'Claude Fable 5.2', org: 'Anthropic', score: 65, flag: '🇺🇸', note: 'max' },
-        { rank: 2, name: 'Gemini 4 Carbon', org: 'Google', score: 60, flag: '🇺🇸', note: 'high' },
-        { rank: 3, name: 'Claude Opus 5.5', org: 'Anthropic', score: 59, flag: '🇺🇸', note: 'max' },
-        { rank: 4, name: 'GPT-6 Astra', org: 'OpenAI', score: 57, flag: '🇺🇸', note: 'max' },
-        { rank: 5, name: 'GPT-6.1 Sol', org: 'OpenAI', score: 55, flag: '🇺🇸', note: 'max' },
-        { rank: 6, name: 'Claude Sonnet 5.5', org: 'Anthropic', score: 55, flag: '🇺🇸', note: 'max' },
-        { rank: 7, name: 'Gemini 4 Hydrogen', org: 'Google', score: 54, flag: '🇺🇸', note: 'xhigh' },
-        { rank: 8, name: 'GPT-6.1 Terra', org: 'OpenAI', score: 51, flag: '🇺🇸', note: 'max' },
-        { rank: 9, name: 'Gemini 4 Argon', org: 'Google', score: 50, flag: '🇺🇸', note: 'high' },
-        { rank: 10, name: 'Muse Wonder Full', org: 'Meta', score: 50, flag: '🇺🇸', note: 'max' },
+        { rank: 2, name: 'GPT-6.2 Astra', org: 'OpenAI', score: 62, flag: '🇺🇸', note: 'max' },
+        { rank: 3, name: 'Gemini 4 Neon', org: 'Google', score: 62, flag: '🇺🇸', note: 'xhigh' },
+        { rank: 4, name: 'Gemini 4 Carbon', org: 'Google', score: 60, flag: '🇺🇸', note: 'high' },
+        { rank: 5, name: 'Claude Opus 5.5', org: 'Anthropic', score: 59, flag: '🇺🇸', note: 'max' },
+        { rank: 6, name: 'GPT-6.2 Sol', org: 'OpenAI', score: 57, flag: '🇺🇸', note: 'max' },
+        { rank: 7, name: 'Claude Sonnet 5.5', org: 'Anthropic', score: 55, flag: '🇺🇸', note: 'max' },
+        { rank: 8, name: 'Gemini 4 Hydrogen', org: 'Google', score: 54, flag: '🇺🇸', note: 'xhigh' },
+        { rank: 9, name: 'GPT-6.1 Terra', org: 'OpenAI', score: 51, flag: '🇺🇸', note: 'max' },
+        { rank: 10, name: 'Gemini 4 Argon', org: 'Google', score: 51, flag: '🇺🇸', note: 'high' },
       ].map(m => {
         const pct = (m.score / 65) * 100;
-        const isCN = ['Z AI', 'Alibaba', 'MiniMax', 'DeepSeek', 'Kimi', 'Xiaomi', 'StepFun', 'InclusionAI', 'Nex AGI', 'Tencent'].includes(m.org);
+        const isCN = ['Z AI', 'Alibaba', 'MiniMax', 'DeepSeek', 'Kimi', 'Xiaomi', 'StepFun', 'InclusionAI', 'Nex AGI', 'Tencent', 'Baidu'].includes(m.org);
         return (
           <div class="bar-row">
             <div class="bar-rank num">{m.rank}</div>
@@ -179,7 +179,7 @@ function firstPrice(note) {
       <span><span style="display:inline-block;width:.8rem;height:.8rem;background:var(--ink-faint);border-radius:2px;vertical-align:middle;margin-right:.3rem"></span>海外为主</span>
     </div>
     <p style="color:var(--ink-faint);font-size:.82rem;margin-top:.8rem">
-      评分截至 2026-11-16 · 来源：<a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener">Artificial Analysis</a>
+      评分截至 2026-12-08 · 来源：<a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener">Artificial Analysis</a>
     </p>
   </section>
 
@@ -230,29 +230,29 @@ function firstPrice(note) {
     <p class="eyebrow"><span class="bar"></span>便宜用量 · Top 3</p>
     <h2>量大又不追顶尖，这样最省。</h2>
     <p style="color:var(--ink-soft);max-width:62ch;margin-bottom:1.5rem">
-      旗舰模型换代很快，但"够用 + 量大"的需求没变。按当前榜单（2026-11-16）重新排出的 3 条路：
+      旗舰模型换代很快，但"够用 + 量大"的需求没变。按当前榜单（2026-12-08）重新排出的 3 条路：
     </p>
     <div class="top3">
       <div class="top3-card">
         <div class="rank num">No. 1</div>
-        <div class="name">阿里·百炼 Token Plan Lite</div>
-        <div class="price num">¥39/月</div>
-        <p>Qwen3.8 Max 国内第 4（AA 34 分），¥39 即可上手国内前列模型 + 2500 Credits/周。个人版低价档，Coding Plan Lite 已停售，Token Plan 现在是入口。</p>
-        <a class="goto" href="https://www.aliyun.com/benefit/scene/tokenplan" target="_blank" rel="noopener">官方订阅 →</a>
-      </div>
-      <div class="top3-card">
-        <div class="rank num">No. 2</div>
         <div class="name">OpenCode Go</div>
         <div class="price num">$10/月（≈¥72）</div>
-        <p>25 模型一 key 全包：Qwen3.8 Max（国内第4）+ GLM-5.3 + GLM-5.3-Flash。$10 一个订阅覆盖多家旗舰，不用为换模型重新付费。</p>
+        <p>池内含 MiniMax M4（国内第1）与 Kimi K3.1 Pro（国内第2），$10 一个订阅覆盖多家旗舰，不用为换模型重新付费。</p>
         <a class="goto" href="https://opencode.ai/go?ref=Z4S0MDY3TX" target="_blank" rel="noopener sponsored">官方订阅 →</a>
       </div>
       <div class="top3-card">
-        <div class="rank num">No. 3</div>
-        <div class="name">阶跃 Step Plan Flash Mini</div>
+        <div class="rank num">No. 2</div>
+        <div class="name">MiniMax M Plan Go</div>
         <div class="price num">¥49/月</div>
-        <p>Step 5 Preview（AA 29 分，未进国内前4），400M Credits/月，<b>无 5 小时限额</b>、月内任意时段消耗——量大不追顶尖的稳妥选择。</p>
-        <a class="goto" href="https://platform.stepfun.com/docs/zh/step-plan/overview" target="_blank" rel="noopener nofollow">官方订阅 →</a>
+        <p>M4（AA 47 分，国内第1）只走周额度，<b>不受 5 小时限额</b>；旧 Token Plan 已停止新售，M Plan 是当前入口。</p>
+        <a class="goto" href="https://www.minimax.cn/m-plan" target="_blank" rel="noopener">官方订阅 →</a>
+      </div>
+      <div class="top3-card">
+        <div class="rank num">No. 3</div>
+        <div class="name">MiniMax M Plan Explore</div>
+        <div class="price num">¥119/月</div>
+        <p>M Plan 3 倍用量档，含 M4 与 H3 视频，适合一天里连续跑长任务的场景。</p>
+        <a class="goto" href="https://www.minimax.cn/m-plan" target="_blank" rel="noopener">官方订阅 →</a>
       </div>
     </div>
   </section>
